@@ -1,0 +1,6 @@
+{
+  "name": "SHIELD-X",
+  "description": "AI Defence Surveillance & Aerial Trajectory Intelligence System — synthetic trajectory simulation, Kalman tracking, zigzag motion analysis, anomaly detection, and trajectory forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
